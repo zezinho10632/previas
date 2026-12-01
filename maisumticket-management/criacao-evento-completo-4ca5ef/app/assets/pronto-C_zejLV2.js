@@ -1,0 +1,1 @@
+import{d as o,q as t,u as r,e as s,o as a}from"./index-DHZHIEWI.js";const m=o({__name:"pronto",setup(n){const e=t();return r().replace({path:"/previas/b/evento",query:e.query}),(c,p)=>(a(),s("div"))}});export{m as default};

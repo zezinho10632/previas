@@ -1,0 +1,1 @@
+import{R as s}from"./index-DHZHIEWI.js";const u=r=>{const o=String(r??"").replace(",",".").trim();return o===""||Number.isNaN(Number(o))?null:Number(o)},c=()=>{const r=s({});return{mostrar:(e,t)=>r[e]??(t==null||t===0?"":t.toFixed(2).replace(".",",")),digitar:(e,t)=>{r[e]=String(t??"")},sair:(e,t)=>{t!=null&&(r[e]=t.toFixed(2).replace(".",","))}}};export{u as n,c as u};

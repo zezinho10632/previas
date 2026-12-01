@@ -1,1 +1,0 @@
-import{bH as o}from"./index-Dl8-P2O6.js";const c=()=>{const n=o();return{show:s=>n.show(s),success:(s,r)=>n.success(s,r),error:(s,r)=>n.error(s,r),warning:(s,r)=>n.warning(s,r),info:(s,r)=>n.info(s,r),dismiss:()=>n.dismiss()}};export{c as u};

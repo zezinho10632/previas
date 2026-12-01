@@ -1,1 +1,0 @@
-import{_ as n,e as o,h as r,o as t}from"./index-Dl8-P2O6.js";const c={};function s(a,e){return t(),o("div",null,[...e[0]||(e[0]=[r("h1",null,"Relatório de Check-in",-1)])])}const i=n(c,[["render",s]]);export{i as default};

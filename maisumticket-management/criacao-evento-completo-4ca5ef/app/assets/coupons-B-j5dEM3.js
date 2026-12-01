@@ -1,1 +1,0 @@
-import{_ as o,e as n,h as s,o as t}from"./index-Dl8-P2O6.js";const r={};function c(a,e){return t(),n("div",null,[...e[0]||(e[0]=[s("h1",null,"Cupons de Desconto",-1)])])}const u=o(r,[["render",c]]);export{u as default};

@@ -1,1 +1,0 @@
-const E=40;const t=a=>Math.floor(Math.round(a*100)/2)/100,_=(a,e)=>Math.ceil(a*(e??40)/100),o=a=>Number(a??0)>1e4?72:48,N=[{value:"PAY_DIFFERENCE",title:"Paga a diferença para a inteira"},{value:"DENY_ENTRY",title:"Não entra no evento"}];export{E as H,o as a,t as b,N as c,_ as h};
