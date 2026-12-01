@@ -1,0 +1,1 @@
+import{U as o,bu as r,bt as p}from"./index-D-nLz-ht.js";import{c as u}from"./VChip-76xxGn_3.js";const c=o()({name:"VSlideGroupItem",props:r(),emits:{"group:selected":t=>!0},setup(t,s){let{slots:l}=s;const e=p(t,u);return()=>l.default?.({isSelected:e.isSelected.value,select:e.select,toggle:e.toggle,selectedClass:e.selectedClass.value})}});export{c as V};

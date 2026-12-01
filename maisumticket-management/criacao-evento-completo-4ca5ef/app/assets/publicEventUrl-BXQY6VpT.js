@@ -1,0 +1,1 @@
+const n={"management.maisumticket.com.br":"https://www.maisumticket.com.br","management-qa.maisumticket.com.br":"https://qa.maisumticket.com.br"},m=()=>{const t="".trim().replace(/\/+$/,"");return t||(typeof window>"u"?"":n[window.location.hostname]??"")},i=t=>{const e=m();return e&&t?`${e}/evento/${t}`:""};export{m as a,i as p};
