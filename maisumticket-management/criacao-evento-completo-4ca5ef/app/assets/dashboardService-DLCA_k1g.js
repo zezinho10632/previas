@@ -1,0 +1,1 @@
+import{u as s}from"./useApi-CGdiZ0JE.js";class r{resource="/dashboard";async getEventsOverview(e=200){return s(`${this.resource}/events?eventLimit=${e}`).get().json()}async getEventDetail(e){return s(`${this.resource}/events/${e}`).get().json()}}const a=new r;export{a as d};

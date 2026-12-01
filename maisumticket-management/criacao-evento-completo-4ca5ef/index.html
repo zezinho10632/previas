@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR" data-feito="2026-12-01T11:37:30"><head><meta charset="utf-8">
+<!doctype html><html lang="pt-BR" data-feito="2026-12-01T13:03:29"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
 <title>Prévias · +1Ticket · Backoffice do organizador</title>
 <style>
@@ -71,7 +71,7 @@ do preço digitado. Na Taxa as versões podem mudar layout e ordem, nunca os nom
 <p>Cada versão abaixo é navegável: abra, clique e use como se fosse o sistema. Dá para escolher uma inteira ou
 pegar partes de cada uma (por exemplo, a lista da B com o formulário da C). Os problemas de hoje têm código
 (P1, E2…), e cada versão diz quais resolve.</p>
-<section id="escolher"><div class="cartoes"><article class="cartao"><p class="letra">A</p><h3>Conserto mínimo</h3><p>O assistente mantém a mesma ordem de etapas de hoje: Informações básicas, Data e local, Imagens, Layout, Ingressos, Taxa de serviço e Revisar e criar. Os defeitos que mais travam são consertados dentro de cada etapa.</p>
+<section id="escolher"><div class="cartoes"><article class="cartao"><p class="letra">A</p><h3>Conserto mínimo</h3><p>O assistente mantém a ordem de hoje, mas a Taxa de serviço virou um bloco dentro de Ingressos: Informações básicas, Data e local, Imagens, Layout (só com assentos), Ingressos (com a taxa) e Revisar e criar. Os defeitos que mais travam são consertados dentro de cada etapa.</p>
 <ul>
 <li><strong>Ingressos:</strong> abrem perguntando "Seu ingresso é pago ou gratuito?". O cartão mostra só nome, preço e quantidade, e o resto fica em "Mais opções".</li>
 <li><strong>Campos:</strong> o endereço vem a partir do CEP, a data e a categoria começam vazias, e os erros aparecem dentro do campo.</li>
@@ -88,18 +88,23 @@ pegar partes de cada uma (por exemplo, a lista da B com o formulário da C). Os 
 <p><a href="#versao-b">Ver fotos, vídeo e detalhes</a></p></article><article class="cartao"><p class="letra">C</p><h3>A mais simples</h3><p>O produtor começa dizendo o que quer fazer ("Vender ingressos" ou "Fazer um evento gratuito"). Depois cada tela pede uma coisa só, com um botão "Continuar" fixo embaixo. O que não muda a vida do leigo fica escondido, em "Mais opções" ou num ícone "i". No fim, uma tela de conferência diz com todas as letras se o evento já está à venda ou ainda é rascunho, e cada linha tem "Alterar".</p>
 <p><a class="botao" href="app/previas/c?modelo=vazio" target="_blank" rel="noopener">Abrir a versão C</a></p>
 <p><a href="#versao-c">Ver fotos, vídeo e detalhes</a></p></article></div></section>
-
+<details open><summary>Defeitos conhecidos nestas prévias</summary><pre style="white-space:pre-wrap">versão b:
+- 13-ingresso-pago (pc, rota /app/previas/b/etapa/ingressos?modelo=vazio): não abriu: page.fill: Timeout 8000ms exceeded.
+- 13-ingresso-pago (celular, rota /app/previas/b/etapa/ingressos?modelo=vazio): não abriu: page.fill: Timeout 8000ms exceeded.
+versão c:
+- 16-ingressos-preenchidos (pc, rota /app/previas/c/etapa/ingressos?modelo=pago): não abriu: page.click: Timeout 8000ms exceeded.
+- 16-ingressos-preenchidos (celular, rota /app/previas/c/etapa/ingressos?modelo=pago): não abriu: page.click: Timeout 8000ms exceeded.</pre></details>
 <section id="comparacao"><h2>Comparação com hoje</h2><div class="rolavel"><table class="comp"><tr><th></th><th>Hoje</th><th>Versão A</th><th>Versão B</th><th>Versão C</th></tr>
-<tr><th>Telas fotografadas</th><td>5</td><td>18</td><td>17</td><td>26</td></tr>
-<tr><th>Alturas de tela para rolar no celular (média por tela)</th><td>3,3</td><td>1,3</td><td>1,6</td><td>1,1</td></tr>
-<tr><th>Controles visíveis no celular (média por tela)</th><td>30</td><td>20</td><td>15</td><td>13</td></tr>
-<tr><th>Alvos de toque menores que 44 px no celular (total)</th><td>131</td><td>182</td><td>104</td><td>189</td></tr>
+<tr><th>Telas fotografadas</th><td>5</td><td>17</td><td>16</td><td>25</td></tr>
+<tr><th>Alturas de tela para rolar no celular (média por tela)</th><td>3,3</td><td>1,4</td><td>1,5</td><td>1,1</td></tr>
+<tr><th>Controles visíveis no celular (média por tela)</th><td>30</td><td>18</td><td>15</td><td>15</td></tr>
+<tr><th>Alvos de toque menores que 44 px no celular (total)</th><td>131</td><td>62</td><td>79</td><td>135</td></tr>
 <tr><th>Telas com rolagem lateral no celular</th><td>0</td><td>0</td><td>0</td><td>0</td></tr>
 </table><p class="nota">Números medidos no navegador, nas telas fotografadas. As versões têm telas diferentes das de hoje, então a comparação é por média, não tela a tela.</p></div></section>
 <section id="versao-a"><h2>Versão A · Conserto mínimo</h2><p class="nota">As mesmas telas de hoje, com o que está quebrado ou confuso consertado. Menor risco e menor esforço.</p>
 <div class="par"><figure class="pc"><video controls preload="none" src="video/a-pc.mp4"></video><figcaption>Passeio pela versão A · computador</figcaption></figure><figure class="cel"><video controls preload="none" src="video/a-celular.mp4"></video><figcaption>Passeio pela versão A · celular</figcaption></figure></div>
 <div class="texto"><h2>O que é a versão A</h2>
-<p>O assistente mantém a mesma ordem de etapas de hoje: Informações básicas, Data e local, Imagens, Layout, Ingressos, Taxa de serviço e Revisar e criar. Os defeitos que mais travam são consertados dentro de cada etapa.</p>
+<p>O assistente mantém a ordem de hoje, mas a Taxa de serviço virou um bloco dentro de Ingressos: Informações básicas, Data e local, Imagens, Layout (só com assentos), Ingressos (com a taxa) e Revisar e criar. Os defeitos que mais travam são consertados dentro de cada etapa.</p>
 <ul>
 <li><strong>Ingressos:</strong> abrem perguntando "Seu ingresso é pago ou gratuito?". O cartão mostra só nome, preço e quantidade, e o resto fica em "Mais opções".</li>
 <li><strong>Campos:</strong> o endereço vem a partir do CEP, a data e a categoria começam vazias, e os erros aparecem dentro do campo.</li>
@@ -167,19 +172,14 @@ pegar partes de cada uma (por exemplo, a lista da B com o formulário da C). Os 
 <td>E1, E3, E4, E8</td>
 </tr>
 <tr>
-<td>Ingresso pago</td>
+<td>Ingresso pago, com a taxa e os valores em R$ de cada opção</td>
 <td><code>/etapa/ingressos?modelo=pago</code></td>
-<td>E2, E7, F4</td>
+<td>E2, E7, F1–F5</td>
 </tr>
 <tr>
 <td>Aviso antes de criar os ingressos</td>
 <td>mesma rota, depois de clicar em Continuar</td>
 <td>E5, E6</td>
-</tr>
-<tr>
-<td>Taxa de serviço</td>
-<td><code>/etapa/taxa?modelo=pago</code></td>
-<td>F1, F2, F3, F5</td>
 </tr>
 <tr>
 <td>Revisar e criar (pago)</td>
@@ -223,12 +223,12 @@ pegar partes de cada uma (por exemplo, a lista da B com o formulário da C). Os 
 <tr>
 <td>Criar evento gratuito</td>
 <td>7 etapas. Os ingressos já nascem com um "Ingresso Gratuito".</td>
-<td>7 etapas. O produtor escolhe "gratuito" na pergunta e depois o interruptor decide se publica.</td>
+<td>5 etapas. O produtor escolhe "gratuito" na pergunta e depois o interruptor decide se publica.</td>
 </tr>
 <tr>
 <td>Criar evento pago</td>
 <td>7 etapas. Ao trocar para "Inteira", o nome continua "Ingresso Gratuito".</td>
-<td>7 etapas. O produtor escolhe "pago" e informa nome, preço e quantidade. A taxa usa o preço digitado.</td>
+<td>5 etapas. O produtor escolhe "pago" e informa nome, preço e quantidade. A taxa usa o preço digitado.</td>
 </tr>
 <tr>
 <td>Sair no meio</td>
@@ -239,7 +239,7 @@ pegar partes de cada uma (por exemplo, a lista da B com o formulário da C). Os 
 </table>
 <h2>Contras desta versão</h2>
 <ul>
-<li><strong>Estrutura:</strong> continua com 7 etapas. Data e local seguem longos, e o produtor ainda passa por Taxa de serviço mesmo sem entender o assunto.</li>
+<li><strong>Estrutura:</strong> 5 etapas (6 com assentos). Data e local ficam mais curtos (CEP primeiro, endereço só depois); a taxa só aparece quando há ingresso pago.</li>
 <li><strong>Escolha pago/gratuito:</strong> é só a primeira pergunta da etapa Ingressos. Não vira decisão do começo do assistente.</li>
 <li><strong>Esforço: M.</strong> Mexe em seis etapas e no estado compartilhado do assistente. O CEP, a confirmação de assentos e o rascunho salvo dependem do backend, e esses contratos não foram conferidos.</li>
 </ul>
@@ -264,7 +264,19 @@ pegar partes de cada uma (por exemplo, a lista da B com o formulário da C). Os 
 <li><strong>Alvos de toque:</strong> o relatório ainda aponta controles menores que 44 px em várias telas (por exemplo 27 em Informações básicas). Não conferi quais são nem os corrigi, então a regra de 44 px não está cumprida em todas as telas.</li>
 <li><strong>Defeito de console em <code>/criado</code>:</strong> não achei causa no código. <code>criado.vue</code> não carrega imagem nem faz chamada de rede, então não mudei nada. Na primeira rerrodada a fotografia desta tela falhou com "browser has been closed". Na segunda deu ok. Trato como falha do navegador na conferência em lote, não como defeito da tela. Se o erro voltar, vale investigar o ambiente.</li>
 </ul>
-<p><strong>Conferência:</strong> a segunda rodada da fotografia deu "ok" nas 36 capturas (18 telas, em pc e celular). Não houve "SOBRA … na largura", "REDE EXTERNA" nem erro de console.</p></div>
+<p><strong>Conferência:</strong> a segunda rodada da fotografia deu "ok" nas 36 capturas (18 telas, em pc e celular). Não houve "SOBRA … na largura", "REDE EXTERNA" nem erro de console.</p>
+<h2>Rodada 2 (01/12)</h2>
+<ul>
+<li><strong>Taxa:</strong> uma linha por opção ("Você recebe R$ X"); o detalhe (comprador paga / taxa) só na opção marcada; cartão inteiro clicável; sem opção marcada no início, o erro aparece junto do grupo e o foco vai para ele.</li>
+<li><strong>Ingressos:</strong> sem modal; uma linha acima do Continuar avisa que os ingressos serão criados. O cartão mostra "nome · preço" só quando recolhido (botões Editar e Recolher). Gratuito nasce com o nome "Ingresso gratuito"; pago nasce vazio com exemplo no campo.</li>
+<li><strong>Data e local:</strong> o CEP preenche rua, cidade e estado de uma vez; Estado e Categoria têm nome acessível; Presencial/Online são cartões de 48 px clicáveis.</li>
+<li><strong>Imagens:</strong> a dica "i" de "Foto do evento *" diz que a foto é obrigatória e por quê, antes do erro.</li>
+<li><strong>Revisar:</strong> sem o interruptor "Publicar assim que criar"; evento gratuito sempre sai publicado e o botão diz "Publicar evento".</li>
+<li><strong>Básicas:</strong> "Escolhas que não mudam depois" fica no fim, com "i" no lugar do selo; botão "Duplicar um evento anterior" (2 eventos fictícios, datas e taxa voltam em branco).</li>
+<li><strong>Evento criado:</strong> gratuito mostra "Ver evento" e "Copiar link"; pago mostra "Conectar pagamento" e "Ver como fica".</li>
+<li><strong>Menu de etapas:</strong> etapas já feitas continuam clicáveis (voltar).</li>
+<li><strong>Linguagem:</strong> sem "página do evento"; diz "depois de criar".</li>
+</ul></div>
 <h3>Telas (clique na foto para abrir a tela de verdade)</h3>
 <div class="par"><figure class="pc"><a href="app/previas/a/etapa/basicas?modelo=vazio" target="_blank" rel="noopener"><img loading="lazy" src="img/a-pc-01-basicas-vazia.webp" alt="Informações básicas (abre vazia) · computador"></a><figcaption>Informações básicas (abre vazia) · computador</figcaption></figure><figure class="cel"><a href="app/previas/a/etapa/basicas?modelo=vazio" target="_blank" rel="noopener"><img loading="lazy" src="img/a-celular-01-basicas-vazia.webp" alt="Informações básicas (abre vazia) · celular"></a><figcaption>Informações básicas (abre vazia) · celular</figcaption></figure></div>
 <div class="par"><figure class="pc"><a href="app/previas/a/etapa/basicas?modelo=vazio" target="_blank" rel="noopener"><img loading="lazy" src="img/a-pc-02-basicas-erro.webp" alt="Informações básicas: erro dentro dos campos · computador"></a><figcaption>Informações básicas: erro dentro dos campos · computador</figcaption></figure><figure class="cel"><a href="app/previas/a/etapa/basicas?modelo=vazio" target="_blank" rel="noopener"><img loading="lazy" src="img/a-celular-02-basicas-erro.webp" alt="Informações básicas: erro dentro dos campos · celular"></a><figcaption>Informações básicas: erro dentro dos campos · celular</figcaption></figure></div>
@@ -275,9 +287,8 @@ pegar partes de cada uma (por exemplo, a lista da B com o formulário da C). Os 
 <div class="par"><figure class="pc"><a href="app/previas/a/etapa/imagens?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/a-pc-07-imagens-com-foto.webp" alt="Imagens com foto e aviso de corte · computador"></a><figcaption>Imagens com foto e aviso de corte · computador</figcaption></figure><figure class="cel"><a href="app/previas/a/etapa/imagens?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/a-celular-07-imagens-com-foto.webp" alt="Imagens com foto e aviso de corte · celular"></a><figcaption>Imagens com foto e aviso de corte · celular</figcaption></figure></div>
 <div class="par"><figure class="pc"><a href="app/previas/a/etapa/layout?variante=assentos&amp;modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/a-pc-08-layout.webp" alt="Layout (assentos marcados) · computador"></a><figcaption>Layout (assentos marcados) · computador</figcaption></figure><figure class="cel"><a href="app/previas/a/etapa/layout?variante=assentos&amp;modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/a-celular-08-layout.webp" alt="Layout (assentos marcados) · celular"></a><figcaption>Layout (assentos marcados) · celular</figcaption></figure></div>
 <div class="par"><figure class="pc"><a href="app/previas/a/etapa/ingressos?modelo=vazio" target="_blank" rel="noopener"><img loading="lazy" src="img/a-pc-09-ingressos-pergunta.webp" alt="Ingressos: pago ou gratuito? · computador"></a><figcaption>Ingressos: pago ou gratuito? · computador</figcaption></figure><figure class="cel"><a href="app/previas/a/etapa/ingressos?modelo=vazio" target="_blank" rel="noopener"><img loading="lazy" src="img/a-celular-09-ingressos-pergunta.webp" alt="Ingressos: pago ou gratuito? · celular"></a><figcaption>Ingressos: pago ou gratuito? · celular</figcaption></figure></div>
-<div class="par"><figure class="pc"><a href="app/previas/a/etapa/ingressos?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/a-pc-10-ingresso-pago.webp" alt="Ingressos: um ingresso pago · computador"></a><figcaption>Ingressos: um ingresso pago · computador</figcaption></figure><figure class="cel"><a href="app/previas/a/etapa/ingressos?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/a-celular-10-ingresso-pago.webp" alt="Ingressos: um ingresso pago · celular"></a><figcaption>Ingressos: um ingresso pago · celular</figcaption></figure></div>
+<div class="par"><figure class="pc"><a href="app/previas/a/etapa/ingressos?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/a-pc-10-ingresso-pago.webp" alt="Ingressos: um ingresso pago, com a taxa e seus valores · computador"></a><figcaption>Ingressos: um ingresso pago, com a taxa e seus valores · computador</figcaption></figure><figure class="cel"><a href="app/previas/a/etapa/ingressos?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/a-celular-10-ingresso-pago.webp" alt="Ingressos: um ingresso pago, com a taxa e seus valores · celular"></a><figcaption>Ingressos: um ingresso pago, com a taxa e seus valores · celular · cortada</figcaption></figure></div>
 <div class="par"><figure class="pc"><a href="app/previas/a/etapa/ingressos?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/a-pc-11-ingressos-confirmar.webp" alt="Ingressos: aviso antes de criar · computador"></a><figcaption>Ingressos: aviso antes de criar · computador</figcaption></figure><figure class="cel"><a href="app/previas/a/etapa/ingressos?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/a-celular-11-ingressos-confirmar.webp" alt="Ingressos: aviso antes de criar · celular"></a><figcaption>Ingressos: aviso antes de criar · celular</figcaption></figure></div>
-<div class="par"><figure class="pc"><a href="app/previas/a/etapa/taxa?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/a-pc-12-taxa.webp" alt="Taxa de serviço · computador"></a><figcaption>Taxa de serviço · computador</figcaption></figure><figure class="cel"><a href="app/previas/a/etapa/taxa?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/a-celular-12-taxa.webp" alt="Taxa de serviço · celular"></a><figcaption>Taxa de serviço · celular</figcaption></figure></div>
 <div class="par"><figure class="pc"><a href="app/previas/a/etapa/revisar?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/a-pc-13-revisar-pago.webp" alt="Revisar e criar (evento pago) · computador"></a><figcaption>Revisar e criar (evento pago) · computador</figcaption></figure><figure class="cel"><a href="app/previas/a/etapa/revisar?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/a-celular-13-revisar-pago.webp" alt="Revisar e criar (evento pago) · celular"></a><figcaption>Revisar e criar (evento pago) · celular · cortada</figcaption></figure></div>
 <div class="par"><figure class="pc"><a href="app/previas/a/etapa/revisar?modelo=gratuito" target="_blank" rel="noopener"><img loading="lazy" src="img/a-pc-14-revisar-gratuito.webp" alt="Revisar e criar (evento gratuito) · computador"></a><figcaption>Revisar e criar (evento gratuito) · computador</figcaption></figure><figure class="cel"><a href="app/previas/a/etapa/revisar?modelo=gratuito" target="_blank" rel="noopener"><img loading="lazy" src="img/a-celular-14-revisar-gratuito.webp" alt="Revisar e criar (evento gratuito) · celular"></a><figcaption>Revisar e criar (evento gratuito) · celular · cortada</figcaption></figure></div>
 <div class="par"><figure class="pc"><a href="app/previas/a/etapa/basicas?modelo=gratuito" target="_blank" rel="noopener"><img loading="lazy" src="img/a-pc-15-sair-confirmar.webp" alt="Sair do assistente: confirmação · computador"></a><figcaption>Sair do assistente: confirmação · computador</figcaption></figure><figure class="cel"><a href="app/previas/a/etapa/basicas?modelo=gratuito" target="_blank" rel="noopener"><img loading="lazy" src="img/a-celular-15-sair-confirmar.webp" alt="Sair do assistente: confirmação · celular"></a><figcaption>Sair do assistente: confirmação · celular</figcaption></figure></div>
@@ -397,7 +408,7 @@ pegar partes de cada uma (por exemplo, a lista da B com o formulário da C). Os 
 <h2>O que inventei</h2>
 <ul>
 <li>Os textos de aviso: "Ao criar, o evento ainda não fica à venda", o aviso da foto em pé e o texto da tela de escolhas.</li>
-<li>O fluxo "Criar rascunho" na primeira tela e o "Publicar" com segunda confirmação (inspirado no Wix). Não existe hoje no produto.</li>
+<li>O fluxo "Começar" na primeira tela e o "Publicar" com segunda confirmação (inspirado no Wix). Não existe hoje no produto.</li>
 <li>Estados de erro simulados (<code>?cenario=erro</code>) e os botões "usar uma foto de exemplo", só para a prévia.</li>
 <li>Dados de exemplo vêm da base compartilhada, marcados com <code>[exemplo]</code>.</li>
 </ul>
@@ -406,7 +417,27 @@ pegar partes de cada uma (por exemplo, a lista da B com o formulário da C). Os 
 <li>Não mexi no editor de mapa, nas páginas depois de criado o evento, na IA nem nos vídeos de ajuda.</li>
 <li>Não olhei todas as 34 fotos: abri cinco. Das outras, só sei que as medidas passaram.</li>
 <li>Não reproduzi nem corrigi a causa do limite do navegador. Ela vem do servidor de desenvolvimento e do app, que são compartilhados. Só tornei a B mais leve e reduzi o número de telas fotografadas.</li>
-</ul></div>
+</ul>
+<h2>Rodada 2 (01/12)</h2>
+<p>Sem mudança de rotas. Vocabulário único "ainda não publicado" (sem "rascunho"); primeira tela com botão "Começar" e um só aviso; Ingressos sem o campo "Cobrança" (dois botões "Adicionar ingresso pago/gratuito"); revisão mostra o nome da opção de taxa escolhida; avisos com texto escuro (<code>_partes/Aviso.vue</code>); foco no título ao trocar de etapa; alvos de 44 px (<code>_partes/estilo-b.css</code>); Presencial/Online em radios; término sugerido = início + 2 h.</p>
+<h2>Rodada 3 (01/12)</h2>
+<ul>
+<li>1ª tela: só "Como as pessoas entram?" (Venda aberta / Só por convite), nada marcado; "Começar" sem escolha mostra o erro junto do grupo e foca o 1º cartão. Um só aviso (a frase sob o título).</li>
+<li>"Lugares marcados" saiu da 1ª tela: é um switch com "i" na etapa Data e local (antes de Layout e Ingressos). Ligar torna o evento presencial e faz a etapa Layout aparecer.</li>
+<li>Ingressos: "Pago" / "Gratuito" são dois cartões selecionáveis (bolinha + borda); o "Continuar" do rodapé abre o ingresso do tipo escolhido.</li>
+<li>Fotos: <code>critique-versoes/melhoria-b/rodada3-*</code>.</li>
+</ul>
+<h2>Rodada 4 (01/12)</h2>
+<ul>
+<li>Ingressos: erro só depois de tentar continuar; ao escolher Pago/Gratuito o erro some e os campos do ingresso abrem limpos. "i" na pergunta; rótulos "Mais opções: ..." com o conteúdo.</li>
+<li>Taxa: uma linha por opção ("Você recebe por ingresso: R$ X"); comprador paga e taxa só na opção marcada.</li>
+<li>Gratuito: o botão da revisão é "Publicar evento" (cria e publica de uma vez). /pronto: sem banner; pago mostra só "Falta para vender"; publicado mostra só o aviso. Diálogo de publicar adaptado a "só por convite".</li>
+<li>Etapas: componente próprio <code>_partes/Passos.vue</code> (concluídas com check e botão, atual e futuras fora do Tab, texto &gt;= 4,5:1). Títulos em alto contraste, vermelho de erro mais escuro, asterisco na cor do rótulo.</li>
+<li>Endereço manual: erro só numa tentativa nova de continuar; "Digite o nome da rua". Imagens: uma só prévia. 1ª tela: texto curto por opção e "Duplicar um evento anterior" (2 eventos fictícios). Switches com área de toque 52 x 44.</li>
+<li>Fotos: <code>critique-versoes/melhoria-b/rodada4-*</code>.</li>
+</ul>
+<h2>Rodada 5 (01/12)</h2>
+<p>Duplicar um evento anterior não muda mais a entrada escolhida. Só por convite: revisão e /pronto dizem "Só quem você convidar vê e compra", a revisão tem a linha "Como as pessoas entram", e o próximo passo é "Convidar pessoas" (mock). Assentos: a Taxa explica que os valores aparecem quando os preços por setor forem definidos; "Onde acontece" vira texto fixo. A mensagem de CEP não encontrado continua visível ao preencher o endereço à mão. Títulos das opções e resumo da revisão em cor cheia. Fotos: <code>critique-versoes/melhoria-b/rodada5-*</code>.</p></div>
 <h3>Telas (clique na foto para abrir a tela de verdade)</h3>
 <div class="par"><figure class="pc"><a href="app/previas/b?modelo=vazio" target="_blank" rel="noopener"><img loading="lazy" src="img/b-pc-01-inicio.webp" alt="Novo evento: as duas escolhas que não mudam (com &quot;De onde veio este desenho&quot; aberto) · computador"></a><figcaption>Novo evento: as duas escolhas que não mudam (com &quot;De onde veio este desenho&quot; aberto) · computador</figcaption></figure><figure class="cel"><a href="app/previas/b?modelo=vazio" target="_blank" rel="noopener"><img loading="lazy" src="img/b-celular-01-inicio.webp" alt="Novo evento: as duas escolhas que não mudam (com &quot;De onde veio este desenho&quot; aberto) · celular"></a><figcaption>Novo evento: as duas escolhas que não mudam (com &quot;De onde veio este desenho&quot; aberto) · celular · cortada</figcaption></figure></div>
 <div class="par"><figure class="pc"><a href="app/previas/b/etapa/basicas?modelo=vazio" target="_blank" rel="noopener"><img loading="lazy" src="img/b-pc-03-basicas.webp" alt="Informações básicas (nada preenchido) · computador"></a><figcaption>Informações básicas (nada preenchido) · computador</figcaption></figure><figure class="cel"><a href="app/previas/b/etapa/basicas?modelo=vazio" target="_blank" rel="noopener"><img loading="lazy" src="img/b-celular-03-basicas.webp" alt="Informações básicas (nada preenchido) · celular"></a><figcaption>Informações básicas (nada preenchido) · celular</figcaption></figure></div>
@@ -416,7 +447,6 @@ pegar partes de cada uma (por exemplo, a lista da B com o formulário da C). Os 
 <div class="par"><figure class="pc"><a href="app/previas/b/etapa/imagens?modelo=vazio" target="_blank" rel="noopener"><img loading="lazy" src="img/b-pc-10-imagens-flyer.webp" alt="Imagens: flyer em pé, com aviso e prévia do corte · computador"></a><figcaption>Imagens: flyer em pé, com aviso e prévia do corte · computador</figcaption></figure><figure class="cel"><a href="app/previas/b/etapa/imagens?modelo=vazio" target="_blank" rel="noopener"><img loading="lazy" src="img/b-celular-10-imagens-flyer.webp" alt="Imagens: flyer em pé, com aviso e prévia do corte · celular"></a><figcaption>Imagens: flyer em pé, com aviso e prévia do corte · celular</figcaption></figure></div>
 <div class="par"><figure class="pc"><a href="app/previas/b/etapa/layout?modelo=vazio&amp;assentos=1" target="_blank" rel="noopener"><img loading="lazy" src="img/b-pc-11-layout.webp" alt="Layout: escolher um layout (lugares marcados) · computador"></a><figcaption>Layout: escolher um layout (lugares marcados) · computador</figcaption></figure><figure class="cel"><a href="app/previas/b/etapa/layout?modelo=vazio&amp;assentos=1" target="_blank" rel="noopener"><img loading="lazy" src="img/b-celular-11-layout.webp" alt="Layout: escolher um layout (lugares marcados) · celular"></a><figcaption>Layout: escolher um layout (lugares marcados) · celular</figcaption></figure></div>
 <div class="par"><figure class="pc"><a href="app/previas/b/etapa/ingressos?modelo=vazio" target="_blank" rel="noopener"><img loading="lazy" src="img/b-pc-12-ingressos-pergunta.webp" alt="Ingressos: pago ou gratuito? · computador"></a><figcaption>Ingressos: pago ou gratuito? · computador</figcaption></figure><figure class="cel"><a href="app/previas/b/etapa/ingressos?modelo=vazio" target="_blank" rel="noopener"><img loading="lazy" src="img/b-celular-12-ingressos-pergunta.webp" alt="Ingressos: pago ou gratuito? · celular"></a><figcaption>Ingressos: pago ou gratuito? · celular</figcaption></figure></div>
-<div class="par"><figure class="pc"><a href="app/previas/b/etapa/ingressos?modelo=vazio" target="_blank" rel="noopener"><img loading="lazy" src="img/b-pc-13-ingresso-pago.webp" alt="Ingressos: ingresso pago preenchido · computador"></a><figcaption>Ingressos: ingresso pago preenchido · computador</figcaption></figure><figure class="cel"><a href="app/previas/b/etapa/ingressos?modelo=vazio" target="_blank" rel="noopener"><img loading="lazy" src="img/b-celular-13-ingresso-pago.webp" alt="Ingressos: ingresso pago preenchido · celular"></a><figcaption>Ingressos: ingresso pago preenchido · celular</figcaption></figure></div>
 <div class="par"><figure class="pc"><a href="app/previas/b/etapa/ingressos?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/b-pc-14-ingresso-mais-opcoes.webp" alt="Ingressos: &quot;Mais opções (opcional)&quot; aberto · computador"></a><figcaption>Ingressos: &quot;Mais opções (opcional)&quot; aberto · computador</figcaption></figure><figure class="cel"><a href="app/previas/b/etapa/ingressos?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/b-celular-14-ingresso-mais-opcoes.webp" alt="Ingressos: &quot;Mais opções (opcional)&quot; aberto · celular"></a><figcaption>Ingressos: &quot;Mais opções (opcional)&quot; aberto · celular · cortada</figcaption></figure></div>
 <div class="par"><figure class="pc"><a href="app/previas/b/etapa/taxa?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/b-pc-16-taxa.webp" alt="Taxa de serviço com o preço digitado · computador"></a><figcaption>Taxa de serviço com o preço digitado · computador</figcaption></figure><figure class="cel"><a href="app/previas/b/etapa/taxa?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/b-celular-16-taxa.webp" alt="Taxa de serviço com o preço digitado · celular"></a><figcaption>Taxa de serviço com o preço digitado · celular</figcaption></figure></div>
 <div class="par"><figure class="pc"><a href="app/previas/b/etapa/revisar?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/b-pc-17-revisar-pago.webp" alt="Revisar e criar: evento pago · computador"></a><figcaption>Revisar e criar: evento pago · computador</figcaption></figure><figure class="cel"><a href="app/previas/b/etapa/revisar?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/b-celular-17-revisar-pago.webp" alt="Revisar e criar: evento pago · celular"></a><figcaption>Revisar e criar: evento pago · celular · cortada</figcaption></figure></div>
@@ -605,7 +635,6 @@ pegar partes de cada uma (por exemplo, a lista da B com o formulário da C). Os 
 <div class="par"><figure class="pc"><a href="app/previas/c/etapa/foto?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/c-pc-13-foto-ok.webp" alt="Foto deitada · computador"></a><figcaption>Foto deitada · computador</figcaption></figure><figure class="cel"><a href="app/previas/c/etapa/foto?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/c-celular-13-foto-ok.webp" alt="Foto deitada · celular"></a><figcaption>Foto deitada · celular</figcaption></figure></div>
 <div class="par"><figure class="pc"><a href="app/previas/c/etapa/layout?modelo=pago&amp;assentos=1" target="_blank" rel="noopener"><img loading="lazy" src="img/c-pc-14-layout.webp" alt="Escolha do mapa de lugares · computador"></a><figcaption>Escolha do mapa de lugares · computador</figcaption></figure><figure class="cel"><a href="app/previas/c/etapa/layout?modelo=pago&amp;assentos=1" target="_blank" rel="noopener"><img loading="lazy" src="img/c-celular-14-layout.webp" alt="Escolha do mapa de lugares · celular"></a><figcaption>Escolha do mapa de lugares · celular</figcaption></figure></div>
 <div class="par"><figure class="pc"><a href="app/previas/c/etapa/ingressos?modelo=vazio&amp;tipo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/c-pc-15-ingressos-pago.webp" alt="Ingressos pagos (novo) · computador"></a><figcaption>Ingressos pagos (novo) · computador</figcaption></figure><figure class="cel"><a href="app/previas/c/etapa/ingressos?modelo=vazio&amp;tipo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/c-celular-15-ingressos-pago.webp" alt="Ingressos pagos (novo) · celular"></a><figcaption>Ingressos pagos (novo) · celular</figcaption></figure></div>
-<div class="par"><figure class="pc"><a href="app/previas/c/etapa/ingressos?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/c-pc-16-ingressos-preenchidos.webp" alt="Ingressos com mais opções aberta · computador"></a><figcaption>Ingressos com mais opções aberta · computador</figcaption></figure><figure class="cel"><a href="app/previas/c/etapa/ingressos?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/c-celular-16-ingressos-preenchidos.webp" alt="Ingressos com mais opções aberta · celular"></a><figcaption>Ingressos com mais opções aberta · celular</figcaption></figure></div>
 <div class="par"><figure class="pc"><a href="app/previas/c/etapa/ingressos?modelo=vazio&amp;tipo=gratuito" target="_blank" rel="noopener"><img loading="lazy" src="img/c-pc-17-ingressos-gratuito.webp" alt="Ingressos gratuitos · computador"></a><figcaption>Ingressos gratuitos · computador</figcaption></figure><figure class="cel"><a href="app/previas/c/etapa/ingressos?modelo=vazio&amp;tipo=gratuito" target="_blank" rel="noopener"><img loading="lazy" src="img/c-celular-17-ingressos-gratuito.webp" alt="Ingressos gratuitos · celular"></a><figcaption>Ingressos gratuitos · celular</figcaption></figure></div>
 <div class="par"><figure class="pc"><a href="app/previas/c/etapa/taxa?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/c-pc-18-taxa.webp" alt="Taxa de serviço com o preço digitado · computador"></a><figcaption>Taxa de serviço com o preço digitado · computador</figcaption></figure><figure class="cel"><a href="app/previas/c/etapa/taxa?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/c-celular-18-taxa.webp" alt="Taxa de serviço com o preço digitado · celular"></a><figcaption>Taxa de serviço com o preço digitado · celular</figcaption></figure></div>
 <div class="par"><figure class="pc"><a href="app/previas/c/etapa/revisar?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/c-pc-19-revisar-pago.webp" alt="Revisar evento pago · computador"></a><figcaption>Revisar evento pago · computador</figcaption></figure><figure class="cel"><a href="app/previas/c/etapa/revisar?modelo=pago" target="_blank" rel="noopener"><img loading="lazy" src="img/c-celular-19-revisar-pago.webp" alt="Revisar evento pago · celular"></a><figcaption>Revisar evento pago · celular</figcaption></figure></div>

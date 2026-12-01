@@ -1,1 +1,0 @@
-import{_ as s,e as n,h as o,o as r}from"./index-D-nLz-ht.js";const t={};function a(l,e){return r(),n("div",null,[...e[0]||(e[0]=[o("h1",null,"Relatório de Vendas",-1)])])}const d=s(t,[["render",a]]);export{d as default};
